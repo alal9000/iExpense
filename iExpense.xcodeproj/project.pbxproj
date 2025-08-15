@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		934288932E4E7AB3007405F2 /* AddView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 934288922E4E7AB3007405F2 /* AddView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		939D5D682E469FFB005DDE5E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,6 +28,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		934288922E4E7AB3007405F2 /* AddView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddView.swift; sourceTree = "<group>"; };
 		939D5D5A2E469FF9005DDE5E /* iExpense.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iExpense.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		939D5D672E469FFB005DDE5E /* iExpenseTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iExpenseTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		939D5D712E469FFB005DDE5E /* iExpenseUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iExpenseUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -75,6 +80,7 @@
 		939D5D512E469FF9005DDE5E = {
 			isa = PBXGroup;
 			children = (
+				934288922E4E7AB3007405F2 /* AddView.swift */,
 				939D5D5C2E469FF9005DDE5E /* iExpense */,
 				939D5D6A2E469FFB005DDE5E /* iExpenseTests */,
 				939D5D742E469FFB005DDE5E /* iExpenseUITests */,
@@ -236,6 +242,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				934288932E4E7AB3007405F2 /* AddView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
